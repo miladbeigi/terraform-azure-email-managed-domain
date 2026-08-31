@@ -7,7 +7,7 @@ terraform {
   required_providers {
     azapi = {
       source  = "Azure/azapi"
-      version = "1.12.1"
+      version = "1.15.0"
     }
     azurerm = {
       source  = "hashicorp/azurerm"
